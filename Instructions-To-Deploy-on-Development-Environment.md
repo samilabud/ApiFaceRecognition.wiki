@@ -3,7 +3,7 @@ Welcome to the ApiFaceRecognition wiki!
 
 **To run on development you can use:**
 
-PORT=3000 npm start
+npm run start:dev
 
 **To config use:**
 constants/config.js
